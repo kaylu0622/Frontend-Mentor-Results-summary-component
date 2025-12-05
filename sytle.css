@@ -1,0 +1,244 @@
+@font-face {
+  font-family: "content";
+  src: url(./assets/fonts/HankenGrotesk-VariableFont_wght.ttf)
+    format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+:root {
+  --white: hsl(0, 0%, 100%);
+  --black: hsl(0, 0%, 0%);
+
+  --navy950: hsl(224, 30%, 27%);
+  --navy200: hsl(241, 100%, 89%);
+  --navy50: hsl(221, 100%, 96%);
+
+  --blue800: hsl(234, 85%, 45%);
+  --blue50: hsl(234, 71%, 97%);
+
+  --yellow400: hsl(39, 100%, 56%);
+  --yellow50: hsl(38, 100%, 98%);
+
+  --red400: hsl(0, 100%, 67%);
+  --red50: hsl(0, 100%, 98%);
+
+  --green500: hsl(166, 100%, 37%);
+  --green50: hsl(162, 63%, 97%);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "content";
+}
+
+ul {
+  margin-bottom: 2rem;
+}
+
+ul li {
+  list-style-type: none;
+  display: flex;
+  padding: 16.5px 19px;
+  border-radius: 12px;
+}
+
+li + li {
+  margin-top: 1rem;
+}
+
+a {
+  font-size: 18px;
+  text-decoration: none;
+  line-height: 130%;
+  font-weight: 700;
+  border: 0;
+  padding: 16.5px 106px;
+  color: var(--white);
+  background-color: var(--navy950);
+  border-radius: 128px;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+  background-color: var(--blue50);
+}
+
+.card {
+  width: clamp(375px, 100%, 736px);
+  height: 512px;
+  display: flex;
+  background-color: var(--white);
+  border-radius: 2rem;
+}
+
+.result-card,
+.summary-card {
+  width: 50%;
+}
+
+.result-card {
+  background: linear-gradient(#7755ff 0%, #352feb 92%, #2f2ce9 100%);
+  border-radius: 2rem;
+}
+
+.result-content {
+  height: 80%;
+  margin: 45px 54px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.result-title {
+  font-size: 24px;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: center;
+  color: var(--navy200);
+}
+
+.fraction {
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 32px;
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(#4d21c9 0%, rgba(37, 33, 201, 0) 100%);
+  border-radius: 50%;
+}
+
+.score {
+  font-size: 75px;
+  line-height: 100%;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.total {
+  font-size: 18px;
+  line-height: 130%;
+  font-weight: 700;
+  color: var(--navy200);
+}
+
+.great {
+  color: var(--white);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: center;
+}
+
+.comments {
+  color: var(--navy200);
+  font-size: 18px;
+  line-height: 130%;
+  font-weight: 500;
+  text-align: center;
+}
+
+.summary-content {
+  height: 80%;
+  margin: 44.5px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.title-summary {
+  font-size: 24px;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: left;
+  color: var(--navy950);
+  margin-bottom: 2rem;
+}
+
+.reaction-list {
+  background-color: var(--red50);
+}
+
+.mem-list {
+  background-color: var(--yellow50);
+}
+
+.verbal-list {
+  background-color: var(--green50);
+}
+
+.visual-list {
+  background-color: var(--blue50);
+}
+
+.list-content {
+  margin-left: 1rem;
+  font-size: 18px;
+  line-height: 130%;
+  font-weight: 500;
+}
+
+.reaction {
+  color: var(--red400);
+}
+
+.memory {
+  color: var(--yellow400);
+}
+
+.verbal {
+  color: var(--green500);
+}
+
+.visual {
+  color: var(--blue800);
+}
+
+.quota {
+  flex: 1;
+  text-align: right;
+  color: var(--navy950);
+  font-size: 18px;
+  line-height: 130%;
+  font-weight: 700;
+}
+
+.quota > span {
+  color: gray;
+}
+
+@media (max-width: 375px) {
+  .container {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .card {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+  }
+
+  .result-card,
+  .summary-card {
+    width: 100%;
+  }
+
+  .result-card {
+    border-radius: 0 0 2rem 2rem ;
+  }
+}
